@@ -1,0 +1,291 @@
+{
+  "places": [
+    {
+      "id": "room-large-5",
+      "type": "Room",
+      "name": "Large Room 5",
+      "group": "/US/California/San Francisco/Headquarters/",
+      "location": "/Main Campus/Building A/Floor 13/Green Area/",
+      "seatCount": 12,
+      "occupancy": 0,
+      "contract": {
+        "service": "SelectRoom",
+        "name": "Select Room Contract (#987654)",
+        "number": 987654,
+        "expiresAt": 1748832000000
+      },
+      "devices": [
+        {
+          "id": "computer-large-5",
+          "type": "Computer",
+          "name": "DESKTOP-PW8ZH",
+          "version": "3.3.176",
+          "status": "Online",
+          "healthStatus": "NoIssues",
+          "network": {
+            "ip": "10.13.5.10",
+            "mac": "54:05:DB:AC:35:10"
+          },
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "rally-large-5",
+          "type": "Logitech",
+          "name": "Rally",
+          "version": "1.2.69",
+          "serial": "RALLY-LARGE-5",
+          "status": "Online",
+          "healthStatus": "Warning",
+          "peripherals": {
+            "camera": {"count": {"actual": 1, "expected": 1}},
+            "micPod": {"count": {"actual": 1, "expected": 2}},
+            "micPodHub": {"count": {"actual": 1, "expected": 1}},
+            "speaker": {"count": {"actual": 2, "expected": 2}}
+          },
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "spot-large-5",
+          "type": "Logitech",
+          "name": "Spot",
+          "version": "1.0.5",
+          "serial": "SPOT-LARGE-5",
+          "status": "Online",
+          "healthStatus": "NoIssues",
+          "sensors": {
+            "latestTs": 1717200120000,
+            "co2": 650,
+            "pressure": 101325,
+            "temperature": 22.5,
+            "humidity": 45.2,
+            "tvoc": 180,
+            "pm10": 5,
+            "pm25": 3,
+            "presence": 1
+          },
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        }
+      ],
+      "createdAt": 1717200000000
+    },
+    {
+      "id": "desk-13",
+      "type": "Desk",
+      "name": "Desk 13",
+      "location": "/Main Campus/Building A/Floor 13/Green Area/",
+      "contract": {
+        "service": "SelectDesk",
+        "name": "Select Desk Contract (#987655)",
+        "number": 987655,
+        "expiresAt": 1756684800000
+      },
+      "devices": [
+        {
+          "id": "dock-flex-desk-13",
+          "type": "Logitech",
+          "name": "Logi Dock Flex",
+          "version": "1.12.252",
+          "serial": "30VV78",
+          "status": "Online",
+          "healthStatus": "NoIssues",
+          "warranty": {
+            "type": "SelectDesk",
+            "expiresAt": 1759852800000
+          },
+          "network": {
+            "ip": "10.11.16.237",
+            "mac": "44:73:D6:B4:97:90",
+            "hostName": "DockFlex-30VV78",
+            "wired": {
+              "mode": "dhcp",
+              "address": "10.11.16.237",
+              "gateway": "10.11.16.1",
+              "subnetMask": "255.255.254.0",
+              "dns": ["10.11.16.7", "1.1.1.1"]
+            },
+            "wireless": null
+          },
+          "lastSeen": 1717200121230,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "brio-desk-13",
+          "type": "Logitech",
+          "name": "Brio 505",
+          "status": "Online",
+          "healthStatus": "NoIssues",
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "keyboard-desk-13",
+          "type": "Generic",
+          "name": "USB Keyboard",
+          "status": "Offline",
+          "healthStatus": "Error",
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        }
+      ],
+      "createdAt": 1717200000000
+    },
+    {
+      "id": "room-small-1",
+      "type": "Room",
+      "name": "Small Room 1",
+      "group": "/US/California/San Francisco/Headquarters/",
+      "location": "/",
+      "seatCount": 4,
+      "occupancy": 0,
+      "license": "Select",
+      "devices": [
+        {
+          "id": "computer-small-1",
+          "type": "Computer",
+          "name": "DESKTOP-PW8QH",
+          "version": "3.3.176",
+          "status": "Offline",
+          "healthStatus": "Error",
+          "network": {
+            "ip": "10.128.210.244",
+            "mac": "54:05:DB:AC:34:82"
+          },
+          "lastSeen": 1717200060000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "tap-small-1",
+          "type": "Logitech",
+          "name": "Tap",
+          "version": "1.0.10",
+          "status": "Offline",
+          "healthStatus": "Error",
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "bcc950-small-1",
+          "type": "Generic",
+          "name": "BCC950",
+          "status": "Offline",
+          "healthStatus": "Error",
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        }
+      ],
+      "createdAt": 1717200000000
+    },
+    {
+      "id": "room-boardroom",
+      "type": "Room",
+      "name": "Boardroom",
+      "group": "/",
+      "location": "/",
+      "seatCount": 0,
+      "occupancy": 8,
+      "license": "Essential",
+      "devices": [
+        {
+          "id": "rallybar-boardroom",
+          "type": "Logitech",
+          "name": "Rally Bar",
+          "version": "1.12.252",
+          "serial": "2685Y5O4TW98",
+          "status": "InUse",
+          "healthStatus": "NoIssues",
+          "network": {
+            "ip": "192.168.10.26",
+            "mac": "44:73:D6:C7:42:45",
+            "hostName": "RallyBar-1L5V32",
+            "wired": {
+              "mode": "dhcp",
+              "address": "192.168.10.26",
+              "gateway": "192.168.10.1",
+              "subnetMask": "255.255.255.0",
+              "dns": ["192.168.10.1"]
+            },
+            "wireless": null
+          },
+          "warranty": {"type": "StandardWarranty"},
+          "lastSeen": 1717200123000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "tapip-boardroom",
+          "type": "Logitech",
+          "name": "Tap IP",
+          "version": "1.12.252",
+          "serial": "2685Y5O4TP98",
+          "status": "InUse",
+          "healthStatus": "NoIssues",
+          "warranty": {"type": "StandardWarranty"},
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "sight-boardroom",
+          "type": "Logitech",
+          "name": "Sight",
+          "version": "1.12.252",
+          "serial": "2685Y5O4TQ98",
+          "status": "InUse",
+          "healthStatus": "NoIssues",
+          "warranty": {"type": "StandardWarranty"},
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        }
+      ],
+      "createdAt": 1717200000000
+    },
+    {
+      "id": "room-training-unlicensed",
+      "type": "Room",
+      "name": "Training Room",
+      "group": "/US/California/San Francisco/",
+      "location": "/Building B/Floor 2/",
+      "createdAt": 1717200000000,
+      "_unlicensed": true
+    },
+    {
+      "id": "room-executive",
+      "type": "Room",
+      "name": "Executive Boardroom",
+      "group": "/US/California/San Francisco/",
+      "location": "/Building A/Floor 5/",
+      "seatCount": 12,
+      "occupancy": 3,
+      "contract": {
+        "service": "SelectRoom",
+        "name": "Select Room Contract (#123456)",
+        "number": 123456,
+        "expiresAt": 1764547200000
+      },
+      "devices": [
+        {
+          "id": "sight-executive",
+          "type": "Logitech",
+          "name": "Sight",
+          "version": "2.0.102",
+          "status": "Online",
+          "healthStatus": "NoIssues",
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        },
+        {
+          "id": "rallybar-executive",
+          "type": "Logitech",
+          "name": "Rally Bar",
+          "version": "2.0.105",
+          "status": "InUse",
+          "healthStatus": "NoIssues",
+          "lastSeen": 1717200000000,
+          "createdAt": 1717200000000
+        }
+      ],
+      "createdAt": 1717200000000
+    }
+  ]
+}

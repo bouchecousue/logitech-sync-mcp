@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<evaluation>
+  <qa_pair>
+    <question>Dans la fixture versionnée, croise le rapport de santé avec les écarts de périphériques. Quel est le nom de la salle contenant l’unique équipement encore Online qui cumule un health status Warning et un nombre réel de Mic Pods inférieur au nombre attendu ? Réponds uniquement par le nom de la salle.</question>
+    <answer>Large Room 5</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Dans la fixture versionnée, identifie tous les équipements simultanément Offline et en health status Error, puis regroupe-les par lieu. Quel est le nom du lieu qui en contient le plus ? Réponds uniquement par son nom.</question>
+    <answer>Small Room 1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Dans la fixture versionnée, recherche d’abord l’équipement dont le numéro de série se termine par 30VV78, puis confirme son hostname dans l’inventaire réseau. Quel est le nom du lieu auquel il appartient ? Réponds uniquement par le nom du lieu.</question>
+    <answer>Desk 13</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Dans la fixture versionnée, filtre les capteurs avec CO2 supérieur ou égal à 600 ppm, puis vérifie que la présence vaut 1. Quel est le nom du lieu contenant l’unique capteur correspondant ? Réponds uniquement par le nom du lieu.</question>
+    <answer>Large Room 5</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Établis le rapport de couverture de la fixture au 2025-01-01 avec un horizon de 365 jours. Parmi les contrats de lieu ayant une date d’expiration explicite, quel lieu expire en premier ? Réponds uniquement par le nom du lieu.</question>
+    <answer>Large Room 5</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Établis le rapport de couverture de la fixture au 2025-01-01 avec un horizon de 365 jours, mais ne considère que les garanties d’équipement ayant une date d’expiration explicite. Quel est le nom de l’équipement concerné ? Réponds uniquement par son nom.</question>
+    <answer>Logi Dock Flex</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Dans le relevé d’occupation de la fixture, quel lieu a le plus grand nombre de personnes tout en ayant une capacité inconnue parce que seatCount vaut 0 ? Réponds uniquement par le nom du lieu.</question>
+    <answer>Boardroom</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Dans le relevé d’occupation de la fixture, ignore les salles dont la capacité est inconnue et celles qui sont vides. Quelle salle a alors le pourcentage d’utilisation le plus élevé ? Réponds uniquement par son nom.</question>
+    <answer>Executive Boardroom</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Compare les synthèses d’inventaire de la fixture avec et sans lieux non licenciés, puis retrouve le lieu supplémentaire qui ne renvoie ni contrat ni licence. Quel est son nom ? Réponds uniquement par son nom.</question>
+    <answer>Training Room</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Dans la fixture, les deux ordinateurs exécutent la même version 3.3.176. Croise la recherche, le rapport d’incidents et l’inventaire réseau pour isoler celui qui est Offline et en Error. Quelle est son adresse IP ? Réponds uniquement par l’adresse.</question>
+    <answer>10.128.210.244</answer>
+  </qa_pair>
+</evaluation>
