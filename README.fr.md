@@ -6,6 +6,10 @@
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](https://www.python.org/)
 [![Licence : MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](LICENSE)
 
+<p align="center">
+  <img src="docs/assets/logitech-sync-mcp-bouchecousue-hero.webp" alt="Le personnage BoucheCousue tient un câble sécurisé qui relie un assistant IA aux équipements de salle Logitech Sync" width="1200">
+</p>
+
 Serveur [Model Context Protocol](https://modelcontextprotocol.io/) strictement en lecture seule pour l’API Logitech Sync Cloud. Il transforme l’endpoint d’inventaire des lieux en neuf outils ciblés qu’un client IA peut utiliser pour examiner les salles, bureaux, équipements, statuts, données d’occupation, couvertures, mesures environnementales et informations réseau.
 
 Le serveur est écrit en Python, géré avec [UV](https://docs.astral.sh/uv/) et se connecte à Logitech Sync par authentification TLS mutuelle (mTLS). Les certificats restent sur la machine locale et ne sont jamais acceptés comme arguments d’outil ni renvoyés dans les réponses MCP.
